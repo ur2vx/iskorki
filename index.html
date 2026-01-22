@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волшебные искорки</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-image: url('bg.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: 1;
+        }
+
+        .sparkles-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .sparkle {
+            position: absolute;
+            top: -50px;
+            color: #fcf29b;
+            font-family: serif;
+            user-select: none;
+            opacity: 0.8;
+            animation: fall linear infinite;
+            text-shadow: 0 0 5px rgba(252, 242, 155, 0.5);
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        }
+
+        .s1 { left: 5%; font-size: 18px; animation-duration: 6s; animation-delay: 0s; }
+        .s2 { left: 15%; font-size: 14px; animation-duration: 8s; animation-delay: 2s; }
+        .s3 { left: 25%; font-size: 22px; animation-duration: 5s; animation-delay: 1s; }
+        .s4 { left: 35%; font-size: 16px; animation-duration: 9s; animation-delay: 4s; }
+        .s5 { left: 45%; font-size: 28px; animation-duration: 7s; animation-delay: 0s; }
+        .s6 { left: 55%; font-size: 14px; animation-duration: 10s; animation-delay: 3s; }
+        .s7 { left: 65%; font-size: 20px; animation-duration: 6s; animation-delay: 5s; }
+        .s8 { left: 75%; font-size: 12px; animation-duration: 11s; animation-delay: 1s; }
+        .s9 { left: 85%; font-size: 24px; animation-duration: 8s; animation-delay: 2s; }
+        .s10 { left: 95%; font-size: 18px; animation-duration: 7s; animation-delay: 4s; }
+    </style>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="sparkles-container">
+        <div class="sparkle s1">✦</div>
+        <div class="sparkle s2">✦</div>
+        <div class="sparkle s3">✦</div>
+        <div class="sparkle s4">✦</div>
+        <div class="sparkle s5">✦</div>
+        <div class="sparkle s6">✦</div>
+        <div class="sparkle s7">✦</div>
+        <div class="sparkle s8">✦</div>
+        <div class="sparkle s9">✦</div>
+        <div class="sparkle s10">✦</div>
+        <div class="sparkle s2" style="left: 20%; animation-delay: 5s;">✦</div>
+        <div class="sparkle s5" style="left: 50%; animation-delay: 3s;">✦</div>
+        <div class="sparkle s8" style="left: 80%; animation-delay: 6s;">✦</div>
+    </div>
+
+</body>
+</html>
